@@ -1,0 +1,1280 @@
+[
+  {
+    "id": "radisson-ulyanovsk",
+    "title": "Гостиница Radisson Ульяновск",
+    "zone": "center",
+    "category": "hotel_4",
+    "address": "ул. Гончарова, 25",
+    "lat": 54.315,
+    "lon": 48.3983,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 8085,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.65,
+    "description": "Отель 4* в 500 м от центра (на месте бывшего Hilton Garden Inn). Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/"
+      }
+    ]
+  },
+  {
+    "id": "venets-azimut",
+    "title": "Гостиница «Венец» (AZIMUT Отель Ульяновск)",
+    "zone": "center",
+    "category": "hotel_3",
+    "address": "ул. Спасская, 19/9",
+    "lat": 54.3146,
+    "lon": 48.4022,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 2900,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.45,
+    "description": "Высотная гостиница у Венца, в 300 м от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid8035509/gostinitsa_venets/"
+      }
+    ]
+  },
+  {
+    "id": "sovetskaya",
+    "title": "Гостиница «Советская»",
+    "zone": "center",
+    "category": "hotel_4",
+    "address": "ул. Спасская, 8",
+    "lat": 54.314,
+    "lon": 48.4045,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 8200,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.45,
+    "description": "Гостиница в 400 м от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/"
+      }
+    ]
+  },
+  {
+    "id": "simbirsk-hotel",
+    "title": "Гостиница «Симбирск»",
+    "zone": "center",
+    "category": "hotel_3",
+    "address": "ул. Красноармейская, 2",
+    "lat": 54.3128,
+    "lon": 48.3957,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 3325,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.7,
+    "description": "Гостиница в 600 м от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid8579771/simbirsk/"
+      }
+    ]
+  },
+  {
+    "id": "oktyabrskaya",
+    "title": "Гостиница «Октябрьская»",
+    "zone": "center",
+    "category": "hotel_3",
+    "address": "ул. Плеханова, 1",
+    "lat": 54.3112,
+    "lon": 48.4038,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 4700,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.65,
+    "description": "Гостиница в 700 м от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid8374906/gostinitsa_oktyabrskaya/"
+      }
+    ]
+  },
+  {
+    "id": "hotel-1881",
+    "title": "Бутик-отель «1881»",
+    "zone": "center",
+    "category": "hotel_4",
+    "address": "ул. Карла Маркса, 13/2",
+    "lat": 54.3112,
+    "lon": 48.4,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 6900,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.8,
+    "description": "Мини-отель в 600 м от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid8852653/1881_butik_hotel/"
+      }
+    ]
+  },
+  {
+    "id": "barcelona",
+    "title": "Отель «Барселона»",
+    "zone": "center",
+    "category": "hotel_4",
+    "address": "ул. Бебеля, 45",
+    "lat": 54.3085,
+    "lon": 48.3945,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 5550,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.55,
+    "description": "Отель со спа в 800 м от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/"
+      }
+    ]
+  },
+  {
+    "id": "volga-hotel",
+    "title": "Отель «Волга»",
+    "zone": "center",
+    "category": "hotel_3",
+    "address": "ул. Гончарова, 3/38",
+    "lat": 54.3196,
+    "lon": 48.3997,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 3040,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.35,
+    "description": "Отель в 900 м от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid6830134/volga_4/"
+      }
+    ]
+  },
+  {
+    "id": "art-simbirsk",
+    "title": "Гостиница «Арт Симбирск»",
+    "zone": "center",
+    "category": "hotel_3",
+    "address": "ул. Федерации, 52",
+    "lat": 54.32,
+    "lon": 48.3922,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 2900,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.7,
+    "description": "Гостиница в 1,2 км от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid9082782/art_simbirsk_guest_house/"
+      }
+    ]
+  },
+  {
+    "id": "stary-simbirsk",
+    "title": "Гостиница «Старый Симбирск»",
+    "zone": "center",
+    "category": "hotel_3",
+    "address": "ул. Красноармейская, 93",
+    "lat": 54.3288,
+    "lon": 48.395,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 2100,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.8,
+    "description": "Гостиница в 1,7 км от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid8683379/staryy_simbirsk/"
+      }
+    ]
+  },
+  {
+    "id": "hostel-apelsin",
+    "title": "Хостел «Апельсин»",
+    "zone": "center",
+    "category": "hostel",
+    "address": "ул. Федерации, 7",
+    "lat": 54.3135,
+    "lon": 48.3926,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 400,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 1,
+    "breakfast_included": false,
+    "rating": 4.35,
+    "description": "Хостел в 700 м от центра, цена за место. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/"
+      }
+    ]
+  },
+  {
+    "id": "sweet-home-km",
+    "title": "Апартаменты Sweet home Ulyanovsk",
+    "zone": "center",
+    "category": "apartments",
+    "address": "ул. Карла Маркса, 24/12",
+    "lat": 54.31,
+    "lon": 48.3985,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 3360,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 3,
+    "breakfast_included": false,
+    "rating": 4.65,
+    "description": "Квартира посуточно в 900 м от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid13344259/sweet_home_ulyanovsk_apartments_3_2/"
+      }
+    ]
+  },
+  {
+    "id": "medvedeff-center",
+    "title": "Апартаменты «Медведефф Центр»",
+    "zone": "center",
+    "category": "apartments",
+    "address": "ул. Нижнетатарская, 16",
+    "lat": 54.3262,
+    "lon": 48.399,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 3500,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk/center",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 3,
+    "breakfast_included": false,
+    "rating": 4.35,
+    "description": "Апартаменты в 1,1 км от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk/center"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid8375315/hotel_medvedeff/"
+      }
+    ]
+  },
+  {
+    "id": "regata",
+    "title": "Отель «Регата»",
+    "zone": "center",
+    "category": "hotel_3",
+    "address": "пр-т Нариманова, 16",
+    "lat": 54.3005,
+    "lon": 48.3955,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 2547,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.7,
+    "description": "Отель в 2,4 км от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/"
+      }
+    ]
+  },
+  {
+    "id": "aeroport-hotel",
+    "title": "Гостиница «Аэропорт»",
+    "zone": "zasviyazhye",
+    "category": "hotel_3",
+    "address": "ул. Авиационная, 20, стр. 1",
+    "lat": 54.2755,
+    "lon": 48.244,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 2100,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.7,
+    "description": "Рядом с музеем гражданской авиации, 11,5 км от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid8880928/aeroport_hotel_6/"
+      }
+    ]
+  },
+  {
+    "id": "art-ulyanovsk-right",
+    "title": "Отель «Арт-Ульяновск Правый берег»",
+    "zone": "zasviyazhye",
+    "category": "hotel_3",
+    "address": "Московское ш., 9, корп. 1",
+    "lat": 54.299,
+    "lon": 48.35,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 3800,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.55,
+    "description": "Отель в Засвияжье, 7,7 км от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid8684627/artulyanovsk_pravyij_bereg_hotel/"
+      }
+    ]
+  },
+  {
+    "id": "imperial-resort",
+    "title": "Отель Imperial Resort & SPA",
+    "zone": "zasviyazhye",
+    "category": "hotel_4",
+    "address": "ул. Александровская, 60",
+    "lat": 54.288,
+    "lon": 48.316,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 10450,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.7,
+    "description": "Загородного типа отель со спа рядом с аквапарком. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/mid7811081/imperial_klab_deliuks/"
+      }
+    ]
+  },
+  {
+    "id": "yakhonty-aviator",
+    "title": "Отель «Яхонты Авиатор Ульяновск»",
+    "zone": "zavolzhye",
+    "category": "hotel_4",
+    "address": "пр-т Ленинского Комсомола, 27А",
+    "lat": 54.369,
+    "lon": 48.59,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 1,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 2,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 3,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 4,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 5,
+        "open": "00:00",
+        "close": "23:59"
+      },
+      {
+        "weekday": 6,
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "price_per_night": {
+      "adult_rub": 3600,
+      "reduced_rub": null,
+      "source_url": "https://101hotels.com/main/cities/ulyanovsk",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "room_capacity": 2,
+    "breakfast_included": false,
+    "rating": 4.55,
+    "description": "Отель на левом берегу, 14,4 км от центра. Цена «от» за ночь на сайте-агрегаторе; на конкретные даты может отличаться.",
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://101hotels.com/main/cities/ulyanovsk"
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Островок",
+        "url": "https://ostrovok.ru/hotel/russia/ulyanovsk/"
+      }
+    ]
+  }
+]

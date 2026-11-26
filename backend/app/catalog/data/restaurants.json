@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "demo-coffee-venets",
+    "title": "Кофейня у Венца (заглушка)",
+    "zone": "center",
+    "tier": 1,
+    "avg_bill": {
+      "adult_rub": 350,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "breakfast"
+    ],
+    "lat": 54.3178,
+    "lon": 48.4025,
+    "cuisine": "кофейня",
+    "vegetarian": true,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-canteen-center",
+    "title": "Столовая в центре (заглушка)",
+    "zone": "center",
+    "tier": 1,
+    "avg_bill": {
+      "adult_rub": 400,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "breakfast",
+      "lunch"
+    ],
+    "lat": 54.3158,
+    "lon": 48.3995,
+    "cuisine": "домашняя",
+    "vegetarian": false,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-pelmeni-center",
+    "title": "Пельменная в центре (заглушка)",
+    "zone": "center",
+    "tier": 1,
+    "avg_bill": {
+      "adult_rub": 450,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.317,
+    "lon": 48.4005,
+    "cuisine": "домашняя",
+    "vegetarian": false,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "12:00",
+        "close": "23:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-canteen-lenina",
+    "title": "Столовая на ул. Ленина (заглушка)",
+    "zone": "center",
+    "tier": 1,
+    "avg_bill": {
+      "adult_rub": 380,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.3222,
+    "lon": 48.405,
+    "cuisine": "домашняя",
+    "vegetarian": false,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-cafe-volga",
+    "title": "Кафе волжской кухни (заглушка)",
+    "zone": "center",
+    "tier": 2,
+    "avg_bill": {
+      "adult_rub": 900,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.319,
+    "lon": 48.403,
+    "cuisine": "русская, волжская",
+    "vegetarian": false,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-veg-cafe",
+    "title": "Вегетарианское кафе (заглушка)",
+    "zone": "center",
+    "tier": 2,
+    "avg_bill": {
+      "adult_rub": 750,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.3165,
+    "lon": 48.401,
+    "cuisine": "вегетарианская",
+    "vegetarian": true,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-breakfast-cafe",
+    "title": "Кафе завтраков (заглушка)",
+    "zone": "center",
+    "tier": 2,
+    "avg_bill": {
+      "adult_rub": 600,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "breakfast",
+      "lunch"
+    ],
+    "lat": 54.3145,
+    "lon": 48.4005,
+    "cuisine": "европейская",
+    "vegetarian": true,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-tea-lenina",
+    "title": "Чайная в купеческом квартале (заглушка)",
+    "zone": "center",
+    "tier": 2,
+    "avg_bill": {
+      "adult_rub": 650,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.3236,
+    "lon": 48.406,
+    "cuisine": "русская",
+    "vegetarian": false,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-panorama",
+    "title": "Ресторан с панорамой Волги (заглушка)",
+    "zone": "center",
+    "tier": 3,
+    "avg_bill": {
+      "adult_rub": 1900,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.3182,
+    "lon": 48.406,
+    "cuisine": "русская, авторская",
+    "vegetarian": false,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "12:00",
+        "close": "23:00"
+      }
+    ],
+    "rating": 4.7,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-canteen-tolstogo",
+    "title": "Кафе на ул. Льва Толстого (заглушка)",
+    "zone": "center",
+    "tier": 1,
+    "avg_bill": {
+      "adult_rub": 420,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.3195,
+    "lon": 48.395,
+    "cuisine": "домашняя",
+    "vegetarian": true,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-canteen-roshcha",
+    "title": "Кафе у Винновской рощи (заглушка)",
+    "zone": "center",
+    "tier": 1,
+    "avg_bill": {
+      "adult_rub": 420,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.2965,
+    "lon": 48.399,
+    "cuisine": "домашняя",
+    "vegetarian": false,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-canteen-zasv",
+    "title": "Столовая в Засвияжье (заглушка)",
+    "zone": "zasviyazhye",
+    "tier": 1,
+    "avg_bill": {
+      "adult_rub": 350,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "breakfast",
+      "lunch"
+    ],
+    "lat": 54.2805,
+    "lon": 48.25,
+    "cuisine": "домашняя",
+    "vegetarian": false,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-shawarma-zasv",
+    "title": "Стритфуд в Засвияжье (заглушка)",
+    "zone": "zasviyazhye",
+    "tier": 1,
+    "avg_bill": {
+      "adult_rub": 350,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.289,
+    "lon": 48.317,
+    "cuisine": "стритфуд",
+    "vegetarian": false,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "12:00",
+        "close": "23:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-cafe-zasv",
+    "title": "Кафе в Засвияжье (заглушка)",
+    "zone": "zasviyazhye",
+    "tier": 2,
+    "avg_bill": {
+      "adult_rub": 800,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.29,
+    "lon": 48.319,
+    "cuisine": "европейская",
+    "vegetarian": true,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-canteen-zavolzhye",
+    "title": "Столовая в Заволжье (заглушка)",
+    "zone": "zavolzhye",
+    "tier": 1,
+    "avg_bill": {
+      "adult_rub": 380,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "breakfast",
+      "lunch"
+    ],
+    "lat": 54.36,
+    "lon": 48.582,
+    "cuisine": "домашняя",
+    "vegetarian": false,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-pizza-zavolzhye",
+    "title": "Пиццерия в Заволжье (заглушка)",
+    "zone": "zavolzhye",
+    "tier": 1,
+    "avg_bill": {
+      "adult_rub": 450,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.361,
+    "lon": 48.584,
+    "cuisine": "итальянская",
+    "vegetarian": true,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "12:00",
+        "close": "23:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-cafe-zavolzhye",
+    "title": "Кафе в Заволжье (заглушка)",
+    "zone": "zavolzhye",
+    "tier": 2,
+    "avg_bill": {
+      "adult_rub": 850,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "lunch",
+      "dinner"
+    ],
+    "lat": 54.363,
+    "lon": 48.588,
+    "cuisine": "русская",
+    "vegetarian": true,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "08:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "08:00",
+        "close": "22:00"
+      }
+    ],
+    "rating": 4.4,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  },
+  {
+    "id": "demo-rest-zavolzhye",
+    "title": "Ресторан на берегу (заглушка)",
+    "zone": "zavolzhye",
+    "tier": 3,
+    "avg_bill": {
+      "adult_rub": 1600,
+      "reduced_rub": null,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "meal_types": [
+      "dinner"
+    ],
+    "lat": 54.364,
+    "lon": 48.59,
+    "cuisine": "рыбная",
+    "vegetarian": false,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "12:00",
+        "close": "23:00"
+      }
+    ],
+    "rating": 4.6,
+    "demo": true,
+    "needs_check": [
+      "существование",
+      "адрес",
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "address": "заглушка: заменить реальным заведением",
+    "description": "Заглушка для расчёта бюджета. Заменить реальным заведением с проверенным средним чеком."
+  }
+]

@@ -1,0 +1,29 @@
+# Обратный прокси с HTTPS для Ульяновск Guide AI (Caddy 2, https://caddyserver.com).
+# Установка на сервер: apt install caddy, затем скопировать файл в /etc/caddy/Caddyfile,
+# заменить ДОМЕН и сеть админки и выполнить: systemctl reload caddy
+# Сертификат Let's Encrypt Caddy получает и продлевает сам.
+#
+# Журнал запросов Caddy по умолчанию не ведёт, и включать его не нужно: в нём были бы полные
+# IP-адреса. Приложение пишет свой журнал с маскированными адресами.
+
+ваш-домен.ru {
+	encode zstd gzip
+
+	# Админка: вторая линия защиты перед проверкой в самом приложении.
+	# Впишите ту же сеть, что в GUIDE_ADMIN_ALLOWED_NETWORKS (VPN или офис).
+	@admin_outside {
+		path /admin /admin/* /admin-api/*
+		not remote_ip 10.8.0.0/24
+	}
+	respond @admin_outside 404
+
+	# Caddy сам передаёт настоящий IP в X-Forwarded-For и не доверяет заголовкам от клиента
+	reverse_proxy 127.0.0.1:8000
+
+	header -Server
+}
+
+# Без www
+www.ваш-домен.ru {
+	redir https://ваш-домен.ru{uri} permanent
+}

@@ -1,0 +1,33 @@
+# Секреты и локальные настройки: никогда не коммитим
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Данные
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+.venv/
+
+# Node
+node_modules/
+frontend/dist/
+*.log
+.DS_Store
+
+# Пароль резервных копий
+deploy/.backup-pass
+
+# Локальные архивы, материалы и ключи сервера
+ssh-key-*
+/backups/
+/Claude outputs/
+/*.ods
+/*.pptx

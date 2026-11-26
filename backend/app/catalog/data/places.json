@@ -1,0 +1,3494 @@
+[
+  {
+    "id": "novy-venets",
+    "title": "Бульвар Новый Венец и памятник букве «Ё»",
+    "zone": "center",
+    "category": "nature",
+    "interests": [
+      "volga_nature",
+      "architecture",
+      "kids",
+      "history"
+    ],
+    "address": "бульвар Новый Венец",
+    "lat": 54.3178,
+    "lon": 48.4046,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 60,
+    "rating": 4.8,
+    "description": "Главная прогулочная улица города на высоком правом берегу: панорама Волги и Императорского моста, фонтаны и памятники. Памятник букве «Ё» (2005) стоит у областной научной библиотеки: буква повторяет ту, что впервые напечатал Н. М. Карамзин в альманахе «Аониды» в 1797 году.",
+    "tip": "Лучший свет для фото вечером, на закате над Волгой.",
+    "accessible": true,
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html"
+    ],
+    "photos": [
+      {
+        "url": "/photos/novy-venets.jpg",
+        "author": "Ekorekhova",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Imperial_bridge.jpg"
+      }
+    ]
+  },
+  {
+    "id": "lenin-memorial",
+    "title": "Ленинский мемориал",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "address": "площадь 100-летия со дня рождения В. И. Ленина, 1",
+    "lat": 54.3156,
+    "lon": 48.404,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "18:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 200,
+      "reduced_rub": 100,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 60,
+    "rating": 4.5,
+    "description": "Мемориальный комплекс, построенный к 100-летию со дня рождения Ленина, образец советского модернизма.",
+    "tip": "Экспозиция на реконструкции (по данным на июнь 2026): работают концертный зал и часть павильонов.",
+    "accessible": true,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html"
+    ],
+    "photos": [
+      {
+        "url": "/photos/lenin-memorial.jpg",
+        "author": "Oblam",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Memcenter.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "goncharov-center",
+    "title": "Историко-мемориальный центр-музей И. А. Гончарова",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history"
+    ],
+    "address": "ул. Гончарова, 20/134",
+    "lat": 54.3166,
+    "lon": 48.399,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "18:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 60,
+      "reduced_rub": 20,
+      "source_url": "https://tonkosti.ru/Историко-мемориальный_центр-музей_И._А._Гончарова",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "duration_min": 60,
+    "rating": 4.7,
+    "description": "Музей в купеческом доме XVIII века, где родился писатель Иван Гончаров: личные вещи, рукописи, письма. Отдельные экспозиции о симбирских городских часах и подвале купеческого дома XIX века.",
+    "tip": "Понедельник выходной, в первый вторник месяца санитарный день.",
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html"
+    ],
+    "photos": [
+      {
+        "url": "/photos/goncharov-center.jpg",
+        "author": "Vadim Indeikin",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%98.%D0%90._%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%BE%D0%B2%D0%B0._%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_2013_-_panoramio.jpg"
+      }
+    ]
+  },
+  {
+    "id": "oblomov-sofa",
+    "title": "Памятник дивану Обломова",
+    "zone": "center",
+    "category": "monument",
+    "interests": [
+      "history",
+      "kids"
+    ],
+    "address": "ул. Гончарова",
+    "lat": 54.316,
+    "lon": 48.3988,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 15,
+    "rating": 4.5,
+    "description": "Городская скульптура в честь дивана из романа Гончарова «Обломов», установлена в 2005 году.",
+    "tip": null,
+    "accessible": true,
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "photos": [
+      {
+        "url": "/photos/oblomov-sofa.jpg",
+        "author": "Sergey M R",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_-_%D0%94%D0%B8%D0%B2%D0%B0%D0%BD_%D0%9E%D0%B1%D0%BB%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0_(1)_(%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA).jpg"
+      }
+    ]
+  },
+  {
+    "id": "goncharov-monument",
+    "title": "Памятник И. А. Гончарову",
+    "zone": "center",
+    "category": "monument",
+    "interests": [
+      "history"
+    ],
+    "address": "сквер Гончарова, ул. Гончарова",
+    "lat": 54.3171,
+    "lon": 48.3993,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 10,
+    "rating": 4.5,
+    "description": "Памятник писателю в сквере его имени на главной улице старого Симбирска.",
+    "tip": null,
+    "accessible": true,
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://www.komandirovka.ru/sights/ulyanovsk/"
+    ],
+    "photos": [
+      {
+        "url": "/photos/goncharov-monument.jpg",
+        "author": "Sergey Sebelev",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%BE%D0%B2%D1%83_%D0%B2_%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B5.jpg"
+      }
+    ]
+  },
+  {
+    "id": "kraeved-museum",
+    "title": "Краеведческий музей им. И. А. Гончарова",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history",
+      "kids"
+    ],
+    "address": "бульвар Новый Венец, 3/4",
+    "lat": 54.3168,
+    "lon": 48.405,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "18:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 60,
+      "reduced_rub": 30,
+      "source_url": "https://tonkosti.ru/Краеведческий_музей_Ульяновска",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "duration_min": 90,
+    "rating": 4.6,
+    "description": "Один из старейших музеев Поволжья (открыт в 1895 году): природа и история Симбирского края.",
+    "tip": "Дети до 16 лет бесплатно (по данным источника). Во 2-й и 4-й четверг месяца музей работает 12:00–20:00.",
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "photos": [
+      {
+        "url": "/photos/kraeved-museum.jpg",
+        "author": "Vadim Indeikin",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A5%D1%83%D0%B4%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8_%D0%9A%D1%80%D0%B0%D0%B5%D0%B2%D0%B5%D0%B4%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B8._%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_2013_-_panoramio.jpg"
+      }
+    ]
+  },
+  {
+    "id": "art-museum",
+    "title": "Областной художественный музей",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "architecture",
+      "history"
+    ],
+    "address": "бульвар Новый Венец, 3/4",
+    "lat": 54.317,
+    "lon": 48.4053,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "18:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 150,
+      "reduced_rub": 80,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 90,
+    "rating": 4.7,
+    "description": "Одно из старейших художественных собраний Поволжья: русская и западноевропейская живопись XVIII–XX веков, в том числе «Вечер на море» И. К. Айвазовского (1871).",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html"
+    ],
+    "photos": [
+      {
+        "url": "/photos/art-museum.jpg",
+        "author": "Анна Лесвик",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B0%D0%B5%D0%B2%D0%B5%D0%B4%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%B2_%D0%BE%D1%81%D0%B5%D0%BD%D0%BD%D0%B5%D0%BC_%D1%83%D0%B1%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%B5.jpg"
+      }
+    ]
+  },
+  {
+    "id": "lenin-house",
+    "title": "Дом-музей В. И. Ленина",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history"
+    ],
+    "address": "ул. Ленина, 70",
+    "lat": 54.3233,
+    "lon": 48.4058,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "17:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 150,
+      "reduced_rub": 80,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 45,
+    "rating": 4.6,
+    "description": "Дом, где семья Ульяновых жила в 1878–1887 годах. Объект культурного наследия федерального значения.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html"
+    ],
+    "photos": [
+      {
+        "url": "/photos/lenin-house.jpg",
+        "author": "Ted.ns",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0_%D1%81%D0%BE_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D1%8B_%D0%B4%D0%B2%D0%BE%D1%80%D0%B0.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "rodina-quarter",
+    "title": "Квартал музея-заповедника «Родина В. И. Ленина»",
+    "zone": "center",
+    "category": "architecture",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "address": "ул. Ленина (квартал от ул. Ленина, 43 до 100)",
+    "lat": 54.3225,
+    "lon": 48.4055,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 45,
+    "rating": 4.7,
+    "description": "Сохранённый квартал деревянной и каменной застройки XIX — начала XX века площадью около 44 га: в заповедник входят 17 музеев, два выставочных зала и детский музейный центр.",
+    "tip": "Удобно пройти пешком по улице Ленина и зайти в 1–2 небольших музея по пути.",
+    "accessible": true,
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html"
+    ],
+    "photos": [
+      {
+        "url": "/photos/rodina-quarter.jpg",
+        "author": "kikiwis",
+        "license": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_state_historical_memorial_complex_%22Lenin%60s_Hometown%22._Ulyanovsk._Russia._%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%22%D0%A0%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%22._%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA._%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F_-_panoramio_(2).jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "fire-museum",
+    "title": "Музей «Пожарная охрана Симбирска-Ульяновска»",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history",
+      "kids"
+    ],
+    "address": "ул. Ленина, 43",
+    "lat": 54.3195,
+    "lon": 48.4045,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "17:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 100,
+      "reduced_rub": 50,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 40,
+    "rating": 4.6,
+    "description": "Музей в отреставрированном здании пожарного обоза 1874 года, входит в музей-заповедник.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html",
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "post-museum",
+    "title": "Музей «Почтовое дело Симбирска-Ульяновска»",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history",
+      "kids"
+    ],
+    "address": "ул. Ленина, 50А",
+    "lat": 54.3203,
+    "lon": 48.404,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "17:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 100,
+      "reduced_rub": 50,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 40,
+    "rating": 4.6,
+    "description": "История почты края со второй половины XVII века; можно попробовать писать гусиным пером.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html",
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "merchants-museum",
+    "title": "Музей «Симбирское купечество»",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history",
+      "food"
+    ],
+    "address": "ул. Ленина, 75А",
+    "lat": 54.3228,
+    "lon": 48.4062,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "17:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 150,
+      "reduced_rub": 80,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 45,
+    "rating": 4.7,
+    "description": "Музей в бывшей лавке купцов Жарковых о быте и традициях купечества; есть интерактивные чайные программы «Чай да сахар».",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html",
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "shop-museum",
+    "title": "Музей «Мелочная лавка»",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history",
+      "kids"
+    ],
+    "address": "ул. Ленина, 76",
+    "lat": 54.3231,
+    "lon": 48.4052,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "17:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 100,
+      "reduced_rub": 50,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 30,
+    "rating": 4.6,
+    "description": "Воссозданный небольшой купеческий магазин второй половины XIX века.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "town-life-museum",
+    "title": "Музей-усадьба городского быта",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "address": "ул. Ленина, 90",
+    "lat": 54.3245,
+    "lon": 48.4066,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "17:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 150,
+      "reduced_rub": 80,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 45,
+    "rating": 4.6,
+    "description": "Быт горожан конца XIX — начала XX века во флигеле городской усадьбы.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "photo-museum",
+    "title": "Музей «Симбирская фотография»",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history",
+      "architecture",
+      "kids"
+    ],
+    "address": "ул. Энгельса, 1Б",
+    "lat": 54.3238,
+    "lon": 48.4045,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "17:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 150,
+      "reduced_rub": 80,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 45,
+    "rating": 4.7,
+    "description": "Музей в деревянном здании в стиле модерн, где в 1904 году открылось первое фотоателье Симбирска; работает старинный фотопавильон с костюмами эпохи.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html",
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "lutheran-church",
+    "title": "Евангелическо-лютеранская церковь Св. Марии",
+    "zone": "center",
+    "category": "architecture",
+    "interests": [
+      "architecture",
+      "history"
+    ],
+    "address": "ул. Ленина, 100/22",
+    "lat": 54.3257,
+    "lon": 48.4072,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 15,
+    "rating": 4.4,
+    "description": "Одна из первых кирх города, 1847 год. Осмотр снаружи.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "photos": [
+      {
+        "url": "/photos/lutheran-church.jpg",
+        "author": "Якупов Рамиль",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%B2%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE-%D0%9B%D1%8E%D1%82%D0%B5%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B0_%D0%A1%D0%B2._%D0%9C%D0%B0%D1%80%D0%B8%D0%B8_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0_%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0_(%D0%9A%D0%B8%D1%80%D1%85%D0%B0).jpg"
+      }
+    ]
+  },
+  {
+    "id": "gymnasium-museum",
+    "title": "Музей «Симбирская классическая гимназия»",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history",
+      "kids"
+    ],
+    "address": "ул. Спасская, 18",
+    "lat": 54.3142,
+    "lon": 48.4016,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "18:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 150,
+      "reduced_rub": 80,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 60,
+    "rating": 4.6,
+    "description": "Воссозданная обстановка классической гимназии XIX века.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "yazykov-house",
+    "title": "Литературный музей «Дом Языковых»",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "address": "ул. Спасская, 22",
+    "lat": 54.3141,
+    "lon": 48.4004,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "18:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 150,
+      "reduced_rub": 80,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 45,
+    "rating": 4.6,
+    "description": "Дворянская усадьба в стиле классицизма, связанная с поэтом Николаем Языковым.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ]
+  },
+  {
+    "id": "karamzin-monument",
+    "title": "Памятник Н. М. Карамзину",
+    "zone": "center",
+    "category": "monument",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "address": "Карамзинский сквер, ул. Спасская",
+    "lat": 54.3138,
+    "lon": 48.403,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 15,
+    "rating": 4.6,
+    "description": "Памятник историку Николаю Карамзину, уроженцу Симбирска, установлен в 1845 году.",
+    "tip": null,
+    "accessible": true,
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://www.komandirovka.ru/sights/ulyanovsk/"
+    ],
+    "photos": [
+      {
+        "url": "/photos/karamzin-monument.jpg",
+        "author": "Sergey M R",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B7%D0%B8%D0%BD%D1%83_(2)_(%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA).jpg"
+      }
+    ]
+  },
+  {
+    "id": "wind-organ",
+    "title": "Ветровой орган",
+    "zone": "center",
+    "category": "monument",
+    "interests": [
+      "kids",
+      "architecture"
+    ],
+    "address": "пл. Ленина, 6",
+    "lat": 54.3179,
+    "lon": 48.4026,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 10,
+    "rating": 4.4,
+    "description": "Орган, который «играет» от ветра: создан местными кузнецами и установлен напротив филармонии.",
+    "tip": null,
+    "accessible": true,
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ]
+  },
+  {
+    "id": "plastov-museum",
+    "title": "Музей современного изобразительного искусства им. А. А. Пластова",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "architecture",
+      "history"
+    ],
+    "address": "ул. Льва Толстого, 51",
+    "lat": 54.3188,
+    "lon": 48.3947,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "18:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 150,
+      "reduced_rub": 80,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 60,
+    "rating": 4.6,
+    "description": "Выставки современного искусства и работы художника Аркадия Пластова.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://www.komandirovka.ru/sights/ulyanovsk/"
+    ],
+    "photos": [
+      {
+        "url": "/photos/plastov-museum.jpg",
+        "author": "Sergey M R",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%90._%D0%90._%D0%9F%D0%BB%D0%B0%D1%81%D1%82%D0%BE%D0%B2%D0%B0_(2).jpg"
+      }
+    ]
+  },
+  {
+    "id": "meteo-museum",
+    "title": "Музей «Метеорологическая станция Симбирска»",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "kids",
+      "history"
+    ],
+    "address": "ул. Льва Толстого, 67",
+    "lat": 54.3214,
+    "lon": 48.3952,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "18:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 100,
+      "reduced_rub": 50,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 40,
+    "rating": 4.6,
+    "description": "Единственный в стране музей истории метеорологии, работает с 1998 года.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "zasechnaya-cherta",
+    "title": "Историко-архитектурный комплекс «Симбирская засечная черта»",
+    "zone": "center",
+    "category": "architecture",
+    "interests": [
+      "history",
+      "kids",
+      "architecture"
+    ],
+    "address": "ул. Льва Толстого, 43А",
+    "lat": 54.3172,
+    "lon": 48.394,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "18:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 150,
+      "reduced_rub": 80,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 45,
+    "rating": 4.5,
+    "description": "Восстановленный участок оборонительной линии XVII века с валом, рвом и сторожевыми башнями: с её строительства в 1648 году под руководством Богдана Хитрово начался Симбирск.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска",
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html"
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "chuvash-school",
+    "title": "Музей «Симбирская чувашская школа»",
+    "zone": "center",
+    "category": "museum",
+    "interests": [
+      "history"
+    ],
+    "address": "ул. Воробьёва, 12",
+    "lat": 54.325,
+    "lon": 48.3995,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "18:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "18:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 100,
+      "reduced_rub": 50,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 40,
+    "rating": 4.5,
+    "description": "Музей первой народной школы региона, основанной в 1868 году.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ],
+    "links": [
+      {
+        "kind": "site",
+        "title": "Сайт музея-заповедника",
+        "url": "https://www.ulzapovednik.ru/"
+      }
+    ]
+  },
+  {
+    "id": "bokounin-terem",
+    "title": "Дом-теремок купца Бокоунина",
+    "zone": "center",
+    "category": "architecture",
+    "interests": [
+      "architecture",
+      "kids"
+    ],
+    "address": "ул. Радищева, 4",
+    "lat": 54.3118,
+    "lon": 48.3968,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 10,
+    "rating": 4.5,
+    "description": "Деревянная усадьба в стиле сказочного теремка, построенная около ста лет назад. Осмотр снаружи.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ]
+  },
+  {
+    "id": "druzhby-park",
+    "title": "Парк Дружбы народов",
+    "zone": "center",
+    "category": "nature",
+    "interests": [
+      "volga_nature",
+      "kids"
+    ],
+    "address": "склон Венца",
+    "lat": 54.3205,
+    "lon": 48.411,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 60,
+    "rating": 4.4,
+    "description": "Парк на волжском склоне с видовыми площадками и тенистыми аллеями.",
+    "tip": "На склоне много лестниц, нужна удобная обувь.",
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "адрес"
+    ],
+    "sources": [
+      "https://rg.ru/2019/12/20/reg-pfo/v-ulianovske-poiavilis-shest-osobo-ohraniaemyh-prirodnyh-territorij.html"
+    ]
+  },
+  {
+    "id": "vladimirsky-sad",
+    "title": "Владимирский сад",
+    "zone": "center",
+    "category": "nature",
+    "interests": [
+      "volga_nature",
+      "kids",
+      "history"
+    ],
+    "address": "исторический центр",
+    "lat": 54.3205,
+    "lon": 48.399,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 40,
+    "rating": 4.4,
+    "description": "Старый городской сад в историческом центре.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "адрес"
+    ],
+    "sources": [
+      "https://rg.ru/2019/12/20/reg-pfo/v-ulianovske-poiavilis-shest-osobo-ohraniaemyh-prirodnyh-territorij.html"
+    ]
+  },
+  {
+    "id": "vinnovskaya-roshcha",
+    "title": "Винновская роща",
+    "zone": "center",
+    "category": "nature",
+    "interests": [
+      "volga_nature",
+      "kids",
+      "history"
+    ],
+    "address": "Ленинский район, волжский склон",
+    "lat": 54.295,
+    "lon": 48.4,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 90,
+    "rating": 4.6,
+    "description": "Охраняемый природный парк с липово-дубовым лесом; главная достопримечательность — беседка Гончарова.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "адрес"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html"
+    ]
+  },
+  {
+    "id": "aviation-museum",
+    "title": "Музей истории гражданской авиации (Ту-144)",
+    "zone": "zasviyazhye",
+    "category": "aviation",
+    "interests": [
+      "aviation",
+      "kids",
+      "history"
+    ],
+    "address": "ул. Авиационная, 20А",
+    "lat": 54.276,
+    "lon": 48.245,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "17:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "16:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "16:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 120,
+      "reduced_rub": 0,
+      "source_url": "https://tonkosti.ru/Музей_истории_гражданской_авиации_в_Ульяновске",
+      "checked_at": "2026-10-14",
+      "verified": false
+    },
+    "duration_min": 120,
+    "rating": 4.8,
+    "description": "Коллекция самолётов под открытым небом у аэропорта Ульяновск-Центральный: около 18 га и более 4 000 экспонатов, в том числе сверхзвуковой Ту-144 и единственный сохранившийся АНТ-4 (ТБ-1).",
+    "tip": "Большая часть экспозиции на улице: одевайтесь по погоде.",
+    "accessible": true,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html"
+    ],
+    "photos": [
+      {
+        "url": "/photos/aviation-museum.jpg",
+        "author": "Alexander svt",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tu-144_at_the_Museum.jpg"
+      }
+    ]
+  },
+  {
+    "id": "aleksandrovsky-park",
+    "title": "Александровский парк",
+    "zone": "zasviyazhye",
+    "category": "nature",
+    "interests": [
+      "volga_nature",
+      "kids"
+    ],
+    "address": "Засвияжский район",
+    "lat": 54.2925,
+    "lon": 48.32,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 60,
+    "rating": 4.5,
+    "description": "Молодой парк с лужайками, фонтанами, кафе и детскими площадками.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "адрес"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска",
+      "https://rg.ru/post/ulianovsk-top-17-dostoprimechatelnostej-chto-posmotret-i-kuda-shodit.html"
+    ]
+  },
+  {
+    "id": "aquapark-ulet",
+    "title": "Аквапарк «Улёт»",
+    "zone": "zasviyazhye",
+    "category": "nature",
+    "interests": [
+      "kids"
+    ],
+    "address": "ул. Александровская, 60В",
+    "lat": 54.2875,
+    "lon": 48.315,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "22:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "22:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 1500,
+      "reduced_rub": 1000,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 180,
+    "rating": 4.6,
+    "description": "Круглогодичный аквапарк со скоростными горками для семей и взрослых.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена",
+      "часы"
+    ],
+    "sources": [
+      "https://tonkosti.ru/Достопримечательности_Ульяновска"
+    ]
+  },
+  {
+    "id": "pribrezhny-park",
+    "title": "Парк «Прибрежный»",
+    "zone": "zavolzhye",
+    "category": "nature",
+    "interests": [
+      "volga_nature",
+      "kids"
+    ],
+    "address": "Заволжский район",
+    "lat": 54.362,
+    "lon": 48.585,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 1,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 2,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 3,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 4,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 5,
+        "open": "06:00",
+        "close": "23:00"
+      },
+      {
+        "weekday": 6,
+        "open": "06:00",
+        "close": "23:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 0,
+      "reduced_rub": 0,
+      "source_url": null,
+      "checked_at": null,
+      "verified": false
+    },
+    "duration_min": 90,
+    "rating": 4.5,
+    "description": "Большой парк на левом берегу у воды с видом на правый берег и Венец.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "адрес"
+    ],
+    "sources": [
+      "https://rg.ru/2019/12/20/reg-pfo/v-ulianovske-poiavilis-shest-osobo-ohraniaemyh-prirodnyh-territorij.html"
+    ]
+  },
+  {
+    "id": "tour-classic-ulyanovsk",
+    "title": "Экскурсия «Классический Ульяновск»",
+    "zone": "center",
+    "category": "excursion",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "address": "место встречи уточняется у гида (центр города)",
+    "lat": 54.3166,
+    "lon": 48.4026,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "19:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 4900,
+      "reduced_rub": null,
+      "source_url": "https://www.sputnik8.com/ru/ulyanovsk/activities/43295-klassicheskiy-ulyanovsk-otkrytochnye-dostoprimechatelnosti-goroda",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 90,
+    "rating": 4.8,
+    "description": "Индивидуальная прогулка с гидом по «открыточным» местам города: Венец, площадь Ленина, Гончаровская улица. Хороший старт для первого знакомства с Ульяновском.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://www.sputnik8.com/ru/ulyanovsk/activities/43295-klassicheskiy-ulyanovsk-otkrytochnye-dostoprimechatelnosti-goroda"
+    ],
+    "price_per": "group",
+    "group_max": 10,
+    "photos": [
+      {
+        "url": "/photos/tour-classic.jpg",
+        "author": "Berserkerus",
+        "license": "CC BY-SA 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:The_city_of_Ulyanovsk,_Russia,_Jan._2007.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Спутник8",
+        "url": "https://www.sputnik8.com/ru/ulyanovsk/activities/43295-klassicheskiy-ulyanovsk-otkrytochnye-dostoprimechatelnosti-goroda"
+      }
+    ]
+  },
+  {
+    "id": "tour-neparadny-simbirsk",
+    "title": "Экскурсия «Непарадный Симбирск»",
+    "zone": "center",
+    "category": "excursion",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "address": "место встречи уточняется у гида (центр города)",
+    "lat": 54.3205,
+    "lon": 48.407,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "19:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 6500,
+      "reduced_rub": null,
+      "source_url": "https://www.sputnik8.com/ru/ulyanovsk/activities/42541-neparadnyy-simbirsk",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 120,
+    "rating": 4.8,
+    "description": "Тихие колоритные улочки старого Симбирска, деревянные дома и купеческие особняки в стороне от главных маршрутов.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://www.sputnik8.com/ru/ulyanovsk/activities/42541-neparadnyy-simbirsk"
+    ],
+    "price_per": "group",
+    "group_max": 10,
+    "photos": [
+      {
+        "url": "/photos/tour-neparadny.jpg",
+        "author": "Nick19 FG",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%A1%D0%B8%D0%BC%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B9_%D0%A3%D0%B5%D0%B7%D0%B4%D0%BD%D0%BE%D0%B9_%D0%97%D0%B5%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D1%8B_%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%BE%D0%B2%D0%B0_9_1.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Спутник8",
+        "url": "https://www.sputnik8.com/ru/ulyanovsk/activities/42541-neparadnyy-simbirsk"
+      }
+    ]
+  },
+  {
+    "id": "tour-audioguide",
+    "title": "Аудиогид «По улочкам Симбирска и проспектам Ульяновска»",
+    "zone": "center",
+    "category": "excursion",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "address": "старт у площади Ленина",
+    "lat": 54.3166,
+    "lon": 48.4026,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "19:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 750,
+      "reduced_rub": null,
+      "source_url": "https://www.sputnik8.com/ru/ulyanovsk/activities/83362-po-ulochkam-simbirska-i-prospektam-ulyanovska-audiogid",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 180,
+    "rating": 4.8,
+    "description": "Самостоятельная прогулка с аудиогидом в телефоне: главные места и малоизвестные факты. Можно начать в любое время.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://www.sputnik8.com/ru/ulyanovsk/activities/83362-po-ulochkam-simbirska-i-prospektam-ulyanovska-audiogid"
+    ],
+    "price_per": "group",
+    "group_max": 5,
+    "photos": [
+      {
+        "url": "/photos/goncharov-monument.jpg",
+        "author": "Sergey Sebelev",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%BE%D0%B2%D1%83_%D0%B2_%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B5.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Спутник8",
+        "url": "https://www.sputnik8.com/ru/ulyanovsk/activities/83362-po-ulochkam-simbirska-i-prospektam-ulyanovska-audiogid"
+      }
+    ]
+  },
+  {
+    "id": "tour-full-immersion",
+    "title": "Экскурсия «Пешком по Ульяновску: полное погружение»",
+    "zone": "center",
+    "category": "excursion",
+    "interests": [
+      "history",
+      "architecture",
+      "volga_nature"
+    ],
+    "address": "место встречи уточняется у гида (центр города)",
+    "lat": 54.3178,
+    "lon": 48.4046,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "19:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 7500,
+      "reduced_rub": null,
+      "source_url": "https://www.sputnik8.com/ru/ulyanovsk/activities/80864-peshkom-po-ulyanovsku-polnoe-pogruzhenie",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 180,
+    "rating": 4.8,
+    "description": "Большая трёхчасовая прогулка по историческому центру и Венцу с видами на Волгу.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://www.sputnik8.com/ru/ulyanovsk/activities/80864-peshkom-po-ulyanovsku-polnoe-pogruzhenie"
+    ],
+    "price_per": "group",
+    "group_max": 20,
+    "photos": [
+      {
+        "url": "/photos/kraeved-museum.jpg",
+        "author": "Vadim Indeikin",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A5%D1%83%D0%B4%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8_%D0%9A%D1%80%D0%B0%D0%B5%D0%B2%D0%B5%D0%B4%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B8._%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_2013_-_panoramio.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Спутник8",
+        "url": "https://www.sputnik8.com/ru/ulyanovsk/activities/80864-peshkom-po-ulyanovsku-polnoe-pogruzhenie"
+      }
+    ]
+  },
+  {
+    "id": "tour-city-legends",
+    "title": "Экскурсия «Городские легенды старого Симбирска»",
+    "zone": "center",
+    "category": "excursion",
+    "interests": [
+      "history",
+      "kids"
+    ],
+    "address": "место встречи уточняется у гида (центр города)",
+    "lat": 54.319,
+    "lon": 48.404,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "19:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 5750,
+      "reduced_rub": null,
+      "source_url": "https://www.sputnik8.com/ru/ulyanovsk/activities/47183-gorodskie-legendy-starogo-simbirska",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 120,
+    "rating": 4.8,
+    "description": "Легенды и необычные истории старого города: от купеческих кладов до историй знаменитых симбирян.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://www.sputnik8.com/ru/ulyanovsk/activities/47183-gorodskie-legendy-starogo-simbirska"
+    ],
+    "price_per": "group",
+    "group_max": 15,
+    "photos": [
+      {
+        "url": "/photos/goncharov-center.jpg",
+        "author": "Vadim Indeikin",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%98.%D0%90._%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%BE%D0%B2%D0%B0._%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_2013_-_panoramio.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Спутник8",
+        "url": "https://www.sputnik8.com/ru/ulyanovsk/activities/47183-gorodskie-legendy-starogo-simbirska"
+      }
+    ]
+  },
+  {
+    "id": "tour-museum-quarter",
+    "title": "Экскурсия в Музейный квартал",
+    "zone": "center",
+    "category": "excursion",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "address": "место встречи уточняется у гида (центр города)",
+    "lat": 54.3215,
+    "lon": 48.41,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "19:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 6150,
+      "reduced_rub": null,
+      "source_url": "https://www.sputnik8.com/ru/ulyanovsk/activities/37068-peshehodnaya-ekskursiya-v-muzeynyy-kvartal",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 120,
+    "rating": 4.8,
+    "description": "Прогулка с гидом по кварталу музея-заповедника «Родина В. И. Ленина»: улицы XIX века, усадьбы, быт Симбирска.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://www.sputnik8.com/ru/ulyanovsk/activities/37068-peshehodnaya-ekskursiya-v-muzeynyy-kvartal"
+    ],
+    "price_per": "group",
+    "group_max": 5,
+    "photos": [
+      {
+        "url": "/photos/lenin-house.jpg",
+        "author": "Ted.ns",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0_%D1%81%D0%BE_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D1%8B_%D0%B4%D0%B2%D0%BE%D1%80%D0%B0.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Спутник8",
+        "url": "https://www.sputnik8.com/ru/ulyanovsk/activities/37068-peshehodnaya-ekskursiya-v-muzeynyy-kvartal"
+      }
+    ]
+  },
+  {
+    "id": "tour-four-centuries-venets",
+    "title": "Экскурсия «Четыре века Волжского Венца»",
+    "zone": "center",
+    "category": "excursion",
+    "interests": [
+      "history",
+      "volga_nature"
+    ],
+    "address": "место встречи уточняется у гида (центр города)",
+    "lat": 54.3178,
+    "lon": 48.4046,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "19:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 4500,
+      "reduced_rub": null,
+      "source_url": "https://www.sputnik8.com/ru/ulyanovsk/activities/46036-chetyre-veka-volzhskogo-ventsa",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 60,
+    "rating": 4.8,
+    "description": "Часовая прогулка по Венцу: история высокого берега Волги от крепости XVII века до наших дней.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://www.sputnik8.com/ru/ulyanovsk/activities/46036-chetyre-veka-volzhskogo-ventsa"
+    ],
+    "price_per": "group",
+    "group_max": 10,
+    "photos": [
+      {
+        "url": "/photos/tour-venets.jpg",
+        "author": "Apetrov09703",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:View_of_Ul%27ianovsk_from_Volga_River.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Спутник8",
+        "url": "https://www.sputnik8.com/ru/ulyanovsk/activities/46036-chetyre-veka-volzhskogo-ventsa"
+      }
+    ]
+  },
+  {
+    "id": "tour-architecture-treasures",
+    "title": "Экскурсия «Архитектурные сокровища Симбирска»",
+    "zone": "center",
+    "category": "excursion",
+    "interests": [
+      "architecture"
+    ],
+    "address": "место встречи уточняется у гида (центр города)",
+    "lat": 54.316,
+    "lon": 48.401,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "19:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 5900,
+      "reduced_rub": null,
+      "source_url": "https://www.sputnik8.com/ru/ulyanovsk/activities/80936-arhitekturnye-sokrovischa-simbirska",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 120,
+    "rating": 4.8,
+    "description": "Модерн, классицизм и дерево: самые красивые здания центра и истории их владельцев.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://www.sputnik8.com/ru/ulyanovsk/activities/80936-arhitekturnye-sokrovischa-simbirska"
+    ],
+    "price_per": "group",
+    "group_max": 10,
+    "photos": [
+      {
+        "url": "/photos/tour-architecture.jpg",
+        "author": "Vadimgimov",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ulyanovsk_Goncharova_35.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Спутник8",
+        "url": "https://www.sputnik8.com/ru/ulyanovsk/activities/80936-arhitekturnye-sokrovischa-simbirska"
+      }
+    ]
+  },
+  {
+    "id": "tour-mystic-simbirsk",
+    "title": "Вечерняя экскурсия «Мистический Симбирск»",
+    "zone": "center",
+    "category": "excursion",
+    "interests": [
+      "history"
+    ],
+    "address": "место встречи уточняется у гида (центр города)",
+    "lat": 54.3172,
+    "lon": 48.4035,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "16:00",
+        "close": "20:00"
+      },
+      {
+        "weekday": 1,
+        "open": "16:00",
+        "close": "20:00"
+      },
+      {
+        "weekday": 2,
+        "open": "16:00",
+        "close": "20:00"
+      },
+      {
+        "weekday": 3,
+        "open": "16:00",
+        "close": "20:00"
+      },
+      {
+        "weekday": 4,
+        "open": "16:00",
+        "close": "20:00"
+      },
+      {
+        "weekday": 5,
+        "open": "16:00",
+        "close": "20:00"
+      },
+      {
+        "weekday": 6,
+        "open": "16:00",
+        "close": "20:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 4000,
+      "reduced_rub": null,
+      "source_url": "https://www.sputnik8.com/ru/ulyanovsk/activities/26537-misticheskiy-simbirsk",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 120,
+    "rating": 4.8,
+    "description": "Прогулка в сумерках: городские тайны, легенды о призраках и необычные места старого Симбирска.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://www.sputnik8.com/ru/ulyanovsk/activities/26537-misticheskiy-simbirsk"
+    ],
+    "price_per": "group",
+    "group_max": 30,
+    "photos": [
+      {
+        "url": "/photos/lutheran-church.jpg",
+        "author": "Якупов Рамиль",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%B2%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE-%D0%9B%D1%8E%D1%82%D0%B5%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B0_%D0%A1%D0%B2._%D0%9C%D0%B0%D1%80%D0%B8%D0%B8_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0_%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0_(%D0%9A%D0%B8%D1%80%D1%85%D0%B0).jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Спутник8",
+        "url": "https://www.sputnik8.com/ru/ulyanovsk/activities/26537-misticheskiy-simbirsk"
+      }
+    ]
+  },
+  {
+    "id": "tour-simbirka",
+    "title": "Экскурсия «По руслу реки Симбирки»",
+    "zone": "center",
+    "category": "excursion",
+    "interests": [
+      "history",
+      "volga_nature"
+    ],
+    "address": "место встречи уточняется у гида (центр города)",
+    "lat": 54.311,
+    "lon": 48.395,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "19:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 4100,
+      "reduced_rub": null,
+      "source_url": "https://www.sputnik8.com/ru/ulyanovsk/activities/78586-po-ruslu-reki-simbirki",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 120,
+    "rating": 4.8,
+    "description": "Маршрут вдоль исчезнувшей реки Симбирки: как она формировала город и что от неё осталось.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://www.sputnik8.com/ru/ulyanovsk/activities/78586-po-ruslu-reki-simbirki"
+    ],
+    "price_per": "group",
+    "group_max": 10,
+    "photos": [
+      {
+        "url": "/photos/tour-classic.jpg",
+        "author": "Berserkerus",
+        "license": "CC BY-SA 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:The_city_of_Ulyanovsk,_Russia,_Jan._2007.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Спутник8",
+        "url": "https://www.sputnik8.com/ru/ulyanovsk/activities/78586-po-ruslu-reki-simbirki"
+      }
+    ]
+  },
+  {
+    "id": "tour-lost-podgorie",
+    "title": "Экскурсия «Утраченное Подгорье»",
+    "zone": "center",
+    "category": "excursion",
+    "interests": [
+      "history",
+      "volga_nature"
+    ],
+    "address": "место встречи уточняется у гида (центр города)",
+    "lat": 54.324,
+    "lon": 48.412,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 1,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 2,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 3,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 4,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 5,
+        "open": "10:00",
+        "close": "19:00"
+      },
+      {
+        "weekday": 6,
+        "open": "10:00",
+        "close": "19:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 9000,
+      "reduced_rub": null,
+      "source_url": "https://www.sputnik8.com/ru/ulyanovsk/activities/45095-utrachennoe-podgorie-ili-progulka-po-sklonam-simbirskoy-gory",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 180,
+    "rating": 4.8,
+    "description": "Прогулка по склонам Симбирской горы к Волге: исчезнувшие улицы Подгорья и лучшие виды на реку. Нужна удобная обувь.",
+    "tip": null,
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://www.sputnik8.com/ru/ulyanovsk/activities/45095-utrachennoe-podgorie-ili-progulka-po-sklonam-simbirskoy-gory"
+    ],
+    "price_per": "group",
+    "group_max": 5,
+    "photos": [
+      {
+        "url": "/photos/tour-venets.jpg",
+        "author": "Apetrov09703",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:View_of_Ul%27ianovsk_from_Volga_River.jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "book",
+        "title": "Спутник8",
+        "url": "https://www.sputnik8.com/ru/ulyanovsk/activities/45095-utrachennoe-podgorie-ili-progulka-po-sklonam-simbirskoy-gory"
+      }
+    ]
+  },
+  {
+    "id": "drama-theatre",
+    "title": "Ульяновский драматический театр им. И. А. Гончарова",
+    "zone": "center",
+    "category": "theatre",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "address": "ул. Спасская, 12а",
+    "lat": 54.3188,
+    "lon": 48.4053,
+    "hours": [
+      {
+        "weekday": 0,
+        "open": null,
+        "close": null
+      },
+      {
+        "weekday": 1,
+        "open": "18:00",
+        "close": "21:00"
+      },
+      {
+        "weekday": 2,
+        "open": "17:00",
+        "close": "20:00"
+      },
+      {
+        "weekday": 3,
+        "open": "18:00",
+        "close": "21:00"
+      },
+      {
+        "weekday": 4,
+        "open": "18:00",
+        "close": "21:00"
+      },
+      {
+        "weekday": 5,
+        "open": "17:00",
+        "close": "20:00"
+      },
+      {
+        "weekday": 6,
+        "open": "17:00",
+        "close": "20:00"
+      }
+    ],
+    "price": {
+      "adult_rub": 500,
+      "reduced_rub": 500,
+      "source_url": "https://afisha.yandex.ru/ulyanovsk/theatre/places/dramaticheskii-teatr-im-goncharova",
+      "checked_at": "2026-10-18",
+      "verified": false
+    },
+    "duration_min": 180,
+    "rating": 4.8,
+    "description": "Один из старейших театров Поволжья. Вечерний спектакль хорошо завершает день: билеты по афише октября 2026 года от 200 до 600 ₽, лучшие места дороже.",
+    "tip": "Выберите спектакль в афише театра и купите билеты заранее: на выходные их разбирают.",
+    "accessible": false,
+    "demo": false,
+    "needs_check": [
+      "координаты",
+      "цена"
+    ],
+    "sources": [
+      "https://afisha.yandex.ru/ulyanovsk/theatre/places/dramaticheskii-teatr-im-goncharova"
+    ],
+    "slot": "evening",
+    "photos": [
+      {
+        "url": "/photos/drama-theatre.jpg",
+        "author": "Sergey M R",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D1%80%D0%B0%D0%BC%D1%82%D0%B5%D0%B0%D1%82%D1%80_(2)..jpg"
+      }
+    ],
+    "links": [
+      {
+        "kind": "tickets",
+        "title": "Яндекс Афиша",
+        "url": "https://afisha.yandex.ru/ulyanovsk/theatre/places/dramaticheskii-teatr-im-goncharova"
+      }
+    ]
+  }
+]
